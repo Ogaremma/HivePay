@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#0f172a"/>
+  
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="bitcoinGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7931a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8860f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#f7931a;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Glow effect -->
+  <circle cx="256" cy="256" r="240" fill="url(#glowGradient)"/>
+  
+  <!-- Outer circle -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="url(#bitcoinGradient)" stroke-width="4" opacity="0.5"/>
+  
+  <!-- Bitcoin symbol -->
+  <g transform="translate(256, 256)">
+    <!-- Main circle background -->
+    <circle cx="0" cy="0" r="180" fill="url(#bitcoinGradient)"/>
+    
+    <!-- Bitcoin B symbol -->
+    <text x="0" y="80" font-size="240" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial, sans-serif">₿</text>
+    
+    <!-- Inner circle highlight -->
+    <circle cx="0" cy="0" r="175" fill="none" stroke="white" stroke-width="2" opacity="0.2"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="256" y="460" font-size="32" font-weight="bold" text-anchor="middle" fill="#f7931a" font-family="Arial, sans-serif">HivePay</text>
+</svg>
