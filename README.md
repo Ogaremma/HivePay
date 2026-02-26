@@ -1,6 +1,8 @@
 
 ## Project info
 
+This is a bitcoin integrated wallet with lightning features access to make mass payments anywhere in the world by getting the addresses and creating a batch payment to make payments immediately 
+
 ## How can I edit this code?
 
 There are several ways of editing your application.
